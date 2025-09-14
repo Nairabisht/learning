@@ -1,0 +1,48 @@
+{
+  "users": [
+    {
+      "id": "",
+      "username": "",
+      "lastname": "",
+      "course": "",
+      "file": {
+        "name": "example.pdf",
+        "type": "application/pdf",
+        "size": 12345
+      }
+    },
+    {
+      "id": "4346",
+      "username": "new",
+      "lastname": "user",
+      "course": "nwe",
+      "file": {
+        "name": "Screenshot 2024-12-09 212125.png",
+        "type": "image/png",
+        "size": 204055
+      }
+    },
+    {
+      "id": "be1a",
+      "username": "bvjhm",
+      "lastname": "`hhvjv",
+      "course": "jvjvjv",
+      "file": {
+        "name": "Screenshot 2024-11-24 210502.png",
+        "type": "image/png",
+        "size": 119033
+      }
+    },
+    {
+      "id": "4cb7",
+      "username": "dfd",
+      "lastname": "fdf",
+      "course": "fdfd",
+      "file": {
+        "name": "Screenshot 2024-11-24 210534.png",
+        "type": "image/png",
+        "size": 145560
+      }
+    }
+  ]
+}
